@@ -13,5 +13,7 @@ public class Main {
         );
 
         System.out.println(TaskApp.capitalization(sampleList));
+
+        TaskApp.printStatus();
     }
 }
