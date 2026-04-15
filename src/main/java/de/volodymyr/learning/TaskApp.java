@@ -12,4 +12,11 @@ public class TaskApp {
                 .map(StringUtils::capitalize)
                 .collect(Collectors.joining(", "));
     }
+
+    public static void printStatus() {
+        System.out.println("Gradle is Working!");
+
+
+    }
+
 }
